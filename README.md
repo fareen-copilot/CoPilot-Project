@@ -1,4 +1,6 @@
-# CoPilot Car Loan Calculator
+# CoPilot — Never Buy Solo Again
+
+Car loan calculator for confident car buying.
 
 A responsive car loan calculator built with React and Vite. It estimates monthly payments and total loan cost, and lets you adjust the vehicle price, down payment, trade-in equity, sales tax, fees, APR, and loan term.
 
