@@ -1,4 +1,4 @@
-# Drivewise Car Loan Calculator
+# CoPilot Car Loan Calculator
 
 A responsive car loan calculator built with React and Vite. It estimates monthly payments and total loan cost, and lets you adjust the vehicle price, down payment, trade-in equity, sales tax, fees, APR, and loan term.
 
